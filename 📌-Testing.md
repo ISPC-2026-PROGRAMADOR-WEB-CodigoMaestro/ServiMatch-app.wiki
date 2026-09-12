@@ -5,3 +5,7 @@ Link: https://docs.google.com/document/d/1uBQ7p8ChyTgsMKgVcYG57hkZEZA6Fnu-/edit?
 ## 🧪 Casos de Prueba
 
 Link: https://docs.google.com/spreadsheets/d/1gdPcKl1IQxRM3Sz-pLgHwtNbnVV5TA8d/edit?usp=sharing&ouid=103762791842985726387&rtpof=true&sd=true
+
+## 📸 Evidencias de Pruebas
+
+Link: 
