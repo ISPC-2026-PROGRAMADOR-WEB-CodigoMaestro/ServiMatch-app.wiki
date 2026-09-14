@@ -22,6 +22,10 @@ De esta manera, la plataforma busca fortalecer la conexión entre clientes y tra
 - **Sistema de control de versiones:** Git y GitHub.
 - **Metodología de trabajo:** Scrum.
 
+## 📚 Documentación del Proyecto
+
+- 📄 [Documento IEEE 830](https://docs.google.com/document/d/1xo3eYwUy97wi_NW7Uk0TDt98E8BusynhzEyAdF-bETA/edit?usp=sharing)
+
 ## 👥 Equipo de trabajo - Código Maestro 
 
 | Integrante | Rol |
