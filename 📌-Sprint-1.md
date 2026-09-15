@@ -1,6 +1,6 @@
 ## 📋 Sprint Planning
 
-Link: 
+Link: https://docs.google.com/document/d/1J93jh3vAhEoAkTQi8ekpiw6JBcOj6SN2e0G05ECKDSY/edit?usp=sharing
 
 ## 📝 Daily
 
