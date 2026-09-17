@@ -20,4 +20,6 @@ Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?u
 
 ## 📎 Documentos colaborativos
 
+Link: https://docs.google.com/document/d/1xo3eYwUy97wi_NW7Uk0TDt98E8BusynhzEyAdF-bETA/edit?usp=sharing
+
 
