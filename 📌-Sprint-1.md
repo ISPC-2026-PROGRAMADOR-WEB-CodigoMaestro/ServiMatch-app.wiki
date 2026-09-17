@@ -1,10 +1,14 @@
-## 📋 Sprint Planning
+## 📈 Avances del Sprint
 
 Link: https://docs.google.com/document/d/1J93jh3vAhEoAkTQi8ekpiw6JBcOj6SN2e0G05ECKDSY/edit?usp=sharing
 
 ## 📝 Daily
 
 Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?usp=sharing
+
+## 🎯 Planning Poker
+
+Link: 
 
 ## ✅ Review
 
@@ -13,4 +17,7 @@ Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?u
 ## 🔄 Retrospective
 
 Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?usp=sharing
+
+## 📎 Documentos colaborativos
+
 
