@@ -8,7 +8,7 @@ Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?u
 
 ## 🎯 Planning Poker
 
-Link: 
+Link: https://github.com/ISPC-2026-PROGRAMADOR-WEB-CodigoMaestro/ServiMatch-app/issues/14
 
 ## ✅ Review
 
