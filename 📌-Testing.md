@@ -1,7 +1,3 @@
-# Testing
-
-En esta sección se centraliza la documentación y las evidencias correspondientes al proceso de testing de la aplicación móvil ServiMatch.
-
 ## 📋 Plan de Pruebas
 
 Documento que define el alcance, estrategia, criterios, recursos y planificación de las pruebas realizadas sobre la aplicación.
