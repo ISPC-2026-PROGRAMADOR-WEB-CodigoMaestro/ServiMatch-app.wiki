@@ -1,4 +1,4 @@
-# 📌 Testing
+# Testing
 
 En esta sección se centraliza la documentación y las evidencias correspondientes al proceso de testing de la aplicación móvil ServiMatch.
 
