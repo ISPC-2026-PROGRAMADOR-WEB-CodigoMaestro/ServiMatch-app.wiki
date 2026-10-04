@@ -20,7 +20,7 @@ Carpeta que contiene las capturas y evidencias obtenidas durante la ejecución d
 
 Documento que contiene los defectos detectados durante la ejecución de las pruebas.
 
-Link: https://docs.google.com/document/d/15uxTOQeDWPmEhPNbjLJTcaBKfQ8Dd9nGGot--2GBD2c/edit?usp=sharing
+🔗 [Reporte de Bugs](https://docs.google.com/document/d/15uxTOQeDWPmEhPNbjLJTcaBKfQ8Dd9nGGot--2GBD2c/edit?usp=sharing)
 
 ## 📊 Tablero Kanban
 
