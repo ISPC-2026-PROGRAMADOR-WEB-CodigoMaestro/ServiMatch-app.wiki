@@ -35,7 +35,7 @@ De esta manera, la plataforma busca fortalecer la conexión entre clientes y tra
 
 ## 📝 Documentación ABP
 
-Link: 
+Link: https://drive.google.com/file/d/1cjbBLAYLcatXyMqvizFkoTlLYVpfy2ou/view?usp=drive_link
 
 ## 📝 Poster
 
