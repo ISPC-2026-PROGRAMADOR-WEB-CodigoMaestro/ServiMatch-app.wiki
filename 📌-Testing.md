@@ -27,3 +27,14 @@ Documento que contiene los defectos detectados durante la ejecución de las prue
 Tablero utilizado para realizar el seguimiento de las Historias de Usuario, tareas y bugs durante el desarrollo y proceso de testing.
 
 🔗 [Kanban - ServiMatch](https://github.com/orgs/ISPC-2026-PROGRAMADOR-WEB-CodigoMaestro/projects/3)
+
+## 🔬 Pruebas Unitarias – JUnit + Mockito
+
+Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login y Registro, y Mockito para simular dependencias y evaluar distintos escenarios sin depender del backend.
+
+* Herramientas utilizadas: JUnit 4 y Mockito.
+* Pruebas implementadas: 15 tests unitarios.
+* Login: 6 tests.
+* Registro: 9 tests.
+* Módulos evaluados: Login y Registro.
+* Evidencias: https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
