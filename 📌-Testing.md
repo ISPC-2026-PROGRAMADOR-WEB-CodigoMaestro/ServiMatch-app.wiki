@@ -38,3 +38,15 @@ Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login 
 * Registro: 9 tests.
 * Módulos evaluados: Login y Registro.
 * Evidencias: https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
+
+## 🌐 Pruebas de API - MockWebServer
+
+Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y verificar el comportamiento de Retrofit ante solicitudes exitosas y errores del servidor, sin depender del backend.
+
+* Herramientas utilizadas: JUnit 4, Retrofit y MockWebServer.
+* Pruebas implementadas: 2 tests automatizados.
+* HTTP 200: 1 test.
+* HTTP 500: 1 test.
+* Módulo evaluado: Obtención de ubicaciones.
+* Evidencias: https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
+
