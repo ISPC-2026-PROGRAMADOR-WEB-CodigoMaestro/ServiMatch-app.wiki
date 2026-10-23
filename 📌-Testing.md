@@ -50,3 +50,14 @@ Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y ver
 * Módulo evaluado: Obtención de ubicaciones.
 * Evidencias: https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
 
+
+## 🌐 Pruebas de API – Postman
+
+Se utilizó Postman para realizar pruebas automatizadas sobre la API de Django desplegada en Railway, verificando el funcionamiento de los endpoints, las respuestas HTTP, las validaciones de datos y el manejo de errores.
+
+- Herramientas utilizadas: Postman
+- Pruebas implementadas: 28 solicitudes con validaciones automatizadas.
+- Métodos HTTP evaluados: GET, POST, PUT y DELETE.
+- Módulos evaluados: Usuarios, Login, Roles, Oficios y Ubicaciones.
+- Escenarios evaluados: Consultas, registros, actualización y eliminación de usuarios, validaciones de datos, recursos inexistentes y autenticación.
+- Evidencias: https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
