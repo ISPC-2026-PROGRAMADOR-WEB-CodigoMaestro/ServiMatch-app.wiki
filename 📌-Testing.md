@@ -12,7 +12,7 @@ Planilla que contiene los Test Cases definidos para los diferentes módulos de l
 
 ## 📸 Evidencias de Pruebas
 
-Carpeta que contiene las capturas y evidencias obtenidas durante la ejecución de los casos de prueba.
+Carpeta que contiene las capturas y evidencias obtenidas durante la ejecución de los casos de prueba
 
 🔗 [Evidencias de Pruebas](https://drive.google.com/drive/folders/1J8vk4CowDA2XRA7AAVZLmEuL4FVREjU_?usp=drive_link)
 
@@ -55,7 +55,7 @@ Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y ver
 
 Se utilizó Postman para realizar pruebas automatizadas sobre la API de Django desplegada en Railway, verificando el funcionamiento de los endpoints, las respuestas HTTP, las validaciones de datos y el manejo de errores.
 
-- Herramientas utilizadas: Postman
+- Herramientas utilizadas: Postman.
 - Pruebas implementadas: 28 solicitudes con validaciones automatizadas.
 - Métodos HTTP evaluados: GET, POST, PUT y DELETE.
 - Módulos evaluados: Usuarios, Login, Roles, Oficios y Ubicaciones.
