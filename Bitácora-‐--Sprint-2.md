@@ -4,8 +4,7 @@ Link: https://docs.google.com/document/d/1J93jh3vAhEoAkTQi8ekpiw6JBcOj6SN2e0G05E
 
 ## 🎯 Planning Poker
 
-Link: https://github.com/ISPC-2026-PROGRAMADOR-WEB-CodigoMaestro/ServiMatch-app/issues/14
-
+Link: 
 ## 📎 Documentos colaborativos
 
 - 📄 [Documento IEEE 830](https://docs.google.com/document/d/1xo3eYwUy97wi_NW7Uk0TDt98E8BusynhzEyAdF-bETA/edit?usp=drive_link)
