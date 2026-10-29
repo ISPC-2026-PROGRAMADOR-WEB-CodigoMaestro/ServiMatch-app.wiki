@@ -10,14 +10,6 @@ Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?u
 
 Link: https://github.com/ISPC-2026-PROGRAMADOR-WEB-CodigoMaestro/ServiMatch-app/issues/14
 
-## ✅ Review
-
-Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?usp=sharing
-
-## 🔄 Retrospective
-
-Link: https://drive.google.com/drive/folders/1elXcAomUvA8TX5rfcKpjWTuM_rCfDzLj?usp=sharing
-
 ## 📎 Documentos colaborativos
 
 - 📄 [Documento IEEE 830](https://docs.google.com/document/d/1xo3eYwUy97wi_NW7Uk0TDt98E8BusynhzEyAdF-bETA/edit?usp=drive_link)
