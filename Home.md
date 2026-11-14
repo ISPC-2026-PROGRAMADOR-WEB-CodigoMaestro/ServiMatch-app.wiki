@@ -1,7 +1,7 @@
-# 🛠️ ServiMatch - El servicio ideal, con la confianza que necesitás
+# ServiMatch - El servicio ideal, con la confianza que necesitás
 **Modulo programador de aplicaciones para moviles - Segundo Cuatrimestre - 2026**
 
-## 🧾 Descripción del Proyecto
+## Descripción del Proyecto
 
 **ServiMatch** es una aplicación web desarrollada para facilitar la búsqueda de trabajadores de oficios confiables en la provincia de Córdoba, tales como electricistas, carpinteros, pintores, plomeros, gasistas y otros profesionales independientes.
 
@@ -13,7 +13,7 @@ La propuesta de valor de ServiMatch se basa en brindar mayor confianza , segurid
 
 De esta manera, la plataforma busca fortalecer la conexión entre clientes y trabajadores de oficios de la provincia de Córdoba, promoviendo oportunidades laborales para los profesionales y ofreciendo una solución confiable, organizada y accesible para la contratación de servicios.
 
-## 🧠 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Lenguaje de programación:** Java.
 - **Entorno de desarrollo:** Android Studio.
@@ -22,7 +22,7 @@ De esta manera, la plataforma busca fortalecer la conexión entre clientes y tra
 - **Sistema de control de versiones:** Git y GitHub.
 - **Metodología de trabajo:** Scrum.
 
-## 👥 Equipo de trabajo - Código Maestro 
+## Equipo de trabajo - Código Maestro 
 
 | Integrante | Rol |
 |------------|-----|
@@ -33,10 +33,10 @@ De esta manera, la plataforma busca fortalecer la conexión entre clientes y tra
 | Kevin Cristofer Lorea Tannfeld | Developer |
 | Fernando Guillermo Cazon | Developer |
 
-## 📝 Documentación ABP
+## Documentación ABP
 
 Link: https://drive.google.com/file/d/1cjbBLAYLcatXyMqvizFkoTlLYVpfy2ou/view?usp=drive_link
 
-## 📝 Poster
+## Poster
 
 Link: https://drive.google.com/file/d/1iydP1KchM7qbFQvN7k3s227UJr9NHEp4/view?usp=drive_link
