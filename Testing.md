@@ -1,34 +1,34 @@
-## 📋 Plan de Pruebas
+## Plan de Pruebas
 
 Documento que define el alcance, estrategia, criterios, recursos y planificación de las pruebas realizadas sobre la aplicación.
 
 🔗 [Plan de Pruebas](https://docs.google.com/document/d/1uBQ7p8ChyTgsMKgVcYG57hkZEZA6Fnu-/edit?usp=sharing&ouid=103762791842985726387&rtpof=true&sd=true)
 
-## 🧪 Casos de Prueba
+## Casos de Prueba
 
 Planilla que contiene los Test Cases definidos para los diferentes módulos de la aplicación, incluyendo resultados esperados, resultados obtenidos, estado y trazabilidad.
 
 🔗 [Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1gdPcKl1IQxRM3Sz-pLgHwtNbnVV5TA8d/edit?usp=sharing&ouid=103762791842985726387&rtpof=true&sd=true)
 
-## 📸 Evidencias de Pruebas
+## Evidencias de Pruebas
 
 Carpeta que contiene las capturas y evidencias obtenidas durante la ejecución de los casos de prueba
 
 🔗 [Evidencias de Pruebas](https://drive.google.com/drive/folders/1J8vk4CowDA2XRA7AAVZLmEuL4FVREjU_?usp=drive_link)
 
-## ⚠️ Reporte de Bugs
+## Reporte de Bugs
 
 Documento que contiene los defectos detectados durante la ejecución de las pruebas.
 
 🔗 [Reporte de Bugs](https://docs.google.com/document/d/15uxTOQeDWPmEhPNbjLJTcaBKfQ8Dd9nGGot--2GBD2c/edit?usp=sharing)
 
-## 📊 Tablero Kanban
+## Tablero Kanban
 
 Tablero utilizado para realizar el seguimiento de las Historias de Usuario, tareas y bugs durante el desarrollo y proceso de testing.
 
 🔗 [Kanban - ServiMatch](https://github.com/orgs/ISPC-2026-PROGRAMADOR-WEB-CodigoMaestro/projects/3)
 
-## 🔬 Pruebas Unitarias – JUnit + Mockito
+## Pruebas Unitarias – JUnit + Mockito
 
 Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login y Registro, y Mockito para simular dependencias y evaluar distintos escenarios sin depender del backend.
 
@@ -39,7 +39,7 @@ Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login 
 * Módulos evaluados: Login y Registro.
 * Evidencias: https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
 
-## 🌐 Pruebas de API - MockWebServer
+## Pruebas de API - MockWebServer
 
 Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y verificar el comportamiento de Retrofit ante solicitudes exitosas y errores del servidor, sin depender del backend.
 
@@ -51,7 +51,7 @@ Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y ver
 * Evidencias: https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
 
 
-## 🌐 Pruebas de API – Postman
+## Pruebas de API – Postman
 
 Se utilizó Postman para realizar pruebas automatizadas sobre la API de Django desplegada en Railway, verificando el funcionamiento de los endpoints, las respuestas HTTP, las validaciones de datos y el manejo de errores.
 
