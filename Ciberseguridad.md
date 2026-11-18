@@ -8,4 +8,4 @@ Link: https://docs.google.com/document/d/1AC-p7xwntpb4LzLlUPxcjw-uihv2IumOl0x_6_
 
 ## Planilla de Pruebas
 
-Link: 
+Link: https://docs.google.com/spreadsheets/d/1gdPcKl1IQxRM3Sz-pLgHwtNbnVV5TA8d/edit?usp=sharing&ouid=103762791842985726387&rtpof=true&sd=true
