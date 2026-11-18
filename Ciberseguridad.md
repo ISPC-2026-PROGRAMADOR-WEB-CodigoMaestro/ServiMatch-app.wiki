@@ -5,3 +5,7 @@ Link: https://docs.google.com/document/d/1NxcIjHpCFJ_E3O1040y18kHhd8-Fy67x/edit?
 ## Ciberseguridad Sprint 2
 
 Link: https://docs.google.com/document/d/1AC-p7xwntpb4LzLlUPxcjw-uihv2IumOl0x_6_G9WSc/edit?usp=drive_link
+
+## Planilla de Pruebas
+
+Link: 
