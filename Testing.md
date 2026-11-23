@@ -61,3 +61,14 @@ Se utilizó Postman para realizar pruebas automatizadas sobre la API de Django d
 - Módulos evaluados: Usuarios, Login, Roles, Oficios y Ubicaciones.
 - Escenarios evaluados: Consultas, registros, actualización y eliminación de usuarios, validaciones de datos, recursos inexistentes y autenticación.
 - Evidencias: https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
+
+
+## Pruebas de Accesibilidad – Accessibility Scanne
+
+Se realizaron pruebas de accesibilidad, con el objetivo de verificar que la interfaz sea clara, fácil de utilizar y accesible para diferentes usuarios, evaluando la navegación, la visualización de los elementos y la interacción con las pantallas.
+
+- Herramientas utilizadas: Accessibility Scanne.
+- Pruebas implementadas: Verificación de elementos visuales, navegación, legibilidad y facilidad de interacción.
+- Aspectos evaluados: Contraste de colores, tamaño de textos, botones, etiquetas y accesibilidad de los componentes.
+- Módulos evaluados: Registro, Login, Dasboard, Dashboard Admin, Contacto y Perfil.
+- Evidencias: https://drive.google.com/drive/folders/1x4MFKilzMF6N94fcjShVFZWc-33-Dds8?usp=drive_link
