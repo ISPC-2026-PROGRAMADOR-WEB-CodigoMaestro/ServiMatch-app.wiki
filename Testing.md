@@ -51,15 +51,16 @@ Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y ver
 * Evidencias: https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
 
 
-## Pruebas de API – Postman
+## Pruebas de API – Postman y Newman
 
-Se utilizó Postman para realizar pruebas automatizadas sobre la API de Django desplegada en Railway, verificando el funcionamiento de los endpoints, las respuestas HTTP, las validaciones de datos y el manejo de errores.
+Se utilizaron Postman y Newman para realizar pruebas automatizadas de caja negra sobre la API REST de Django desplegada en Railway, verificando el funcionamiento de los endpoints, las respuestas HTTP, las validaciones de datos y el manejo de errores.
 
-- Herramientas utilizadas: Postman.
-- Pruebas implementadas: 28 solicitudes con validaciones automatizadas.
-- Métodos HTTP evaluados: GET, POST, PUT y DELETE.
-- Módulos evaluados: Usuarios, Login, Roles, Oficios y Ubicaciones.
-- Escenarios evaluados: Consultas, registros, actualización y eliminación de usuarios, validaciones de datos, recursos inexistentes y autenticación.
+- **Herramientas utilizadas:** Postman, Newman y Newman Reporter HTML Extra.
+- **Pruebas implementadas:** 55 solicitudes configuradas con validaciones automatizadas.
+- **Métodos HTTP evaluados:** GET, POST, PUT, PATCH y DELETE.
+- **Módulos evaluados:** Autenticación, Usuarios, Roles, Oficios, Ubicaciones, Profesionales, Contacto y Experiencias Laborales.
+- **Escenarios evaluados:** consultas, registros, actualizaciones, eliminaciones, validaciones de datos, recursos inexistentes, autenticación y autorización.
+- **Automatización:** actualización dinámica de variables y ejecución encadenada de solicitudes.
 - Evidencias: https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
 
 
