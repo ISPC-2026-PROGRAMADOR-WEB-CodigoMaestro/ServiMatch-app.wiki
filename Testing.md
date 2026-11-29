@@ -39,6 +39,7 @@ Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login 
 * Módulos evaluados: Login y Registro.
 * Evidencias: https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
 
+
 ## Pruebas de API - MockWebServer
 
 Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y verificar el comportamiento de Retrofit ante solicitudes exitosas y errores del servidor, sin depender del backend.
@@ -62,6 +63,18 @@ Se utilizaron Postman y Newman para realizar pruebas automatizadas de caja negra
 - **Escenarios evaluados:** consultas, registros, actualizaciones, eliminaciones, validaciones de datos, recursos inexistentes, autenticación y autorización.
 - **Automatización:** actualización dinámica de variables y ejecución encadenada de solicitudes.
 - Evidencias: https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
+
+
+## Pruebas instrumentadas – Espresso + Screen Objects
+
+Se utilizó Espresso para realizar pruebas automatizadas de interfaz de usuario sobre la aplicación móvil, verificando el funcionamiento de los flujos críticos, la navegación entre pantallas, la interacción con los componentes visuales y la comunicación con el backend Django.
+
+- **Herramientas utilizadas:** Espresso.
+- **Pruebas implementadas:** 3 pruebas instrumentadas con validaciones automatizadas.
+- **Módulos evaluados:** Login, Registro y Contacto.
+- **Escenarios evaluados:** inicio de sesión exitoso, registro exitoso de usuario y envío exitoso del formulario de contacto.
+- **Patrones implementados:** Screen Objects y AAA (Arrange, Act, Assert).
+- **Evidencias:** https://drive.google.com/drive/folders/19ePFvSK9hrWsFWBN5i1z0Enw3PvSt7hF?usp=sharing
 
 
 ## Pruebas de Accesibilidad – Accessibility Scanne
