@@ -32,24 +32,22 @@ Tablero utilizado para realizar el seguimiento de las Historias de Usuario, tare
 
 Se utilizó JUnit para comprobar el funcionamiento de las validaciones de Login y Registro, y Mockito para simular dependencias y evaluar distintos escenarios sin depender del backend.
 
-* Herramientas utilizadas: JUnit 4 y Mockito.
-* Pruebas implementadas: 15 tests unitarios.
-* Login: 6 tests.
-* Registro: 9 tests.
-* Módulos evaluados: Login y Registro.
-* Evidencias: https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
+* **Herramientas utilizadas:** JUnit 4 y Mockito.
+* **Pruebas implementadas:** 15 tests unitarios.
+* **Login:** 6 tests.
+* **Registro:** 9 tests.
+* **Módulos evaluados:** Login y Registro.
+* **Evidencias:** https://drive.google.com/drive/folders/1azrFq8HL328XEMvnvbSUvpBDY4Zd5u1A?usp=drive_link
 
 
 ## Pruebas de API - MockWebServer
 
 Se utilizó MockWebServer para simular respuestas HTTP de la API de Django y verificar el comportamiento de Retrofit ante solicitudes exitosas y errores del servidor, sin depender del backend.
 
-* Herramientas utilizadas: JUnit 4, Retrofit y MockWebServer.
-* Pruebas implementadas: 2 tests automatizados.
-* HTTP 200: 1 test.
-* HTTP 500: 1 test.
-* Módulo evaluado: Obtención de ubicaciones.
-* Evidencias: https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
+* **Herramientas utilizadas:** JUnit 4, Retrofit y MockWebServer.
+* **Pruebas implementadas:** 5 tests automatizados.
+* **Módulo evaluado:** Obtención de ubicaciones.
+* **Evidencias:** https://drive.google.com/drive/folders/1oDr6K21cdg_JADi5YrprE3bVbW79aFsn?usp=drive_link
 
 
 ## Pruebas de API – Postman y Newman
@@ -62,7 +60,7 @@ Se utilizaron Postman y Newman para realizar pruebas automatizadas de caja negra
 - **Módulos evaluados:** Autenticación, Usuarios, Roles, Oficios, Ubicaciones, Profesionales, Contacto y Experiencias Laborales.
 - **Escenarios evaluados:** consultas, registros, actualizaciones, eliminaciones, validaciones de datos, recursos inexistentes, autenticación y autorización.
 - **Automatización:** actualización dinámica de variables y ejecución encadenada de solicitudes.
-- Evidencias: https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
+- **Evidencias:** https://drive.google.com/drive/folders/17uYvh3u5raz8_WPbhbzH0zD0MJRc0RCO?usp=drive_link
 
 
 ## Pruebas instrumentadas – Espresso + Screen Objects
@@ -81,8 +79,8 @@ Se utilizó Espresso para realizar pruebas automatizadas de interfaz de usuario 
 
 Se realizaron pruebas de accesibilidad, con el objetivo de verificar que la interfaz sea clara, fácil de utilizar y accesible para diferentes usuarios, evaluando la navegación, la visualización de los elementos y la interacción con las pantallas.
 
-- Herramientas utilizadas: Accessibility Scanne.
-- Pruebas implementadas: Verificación de elementos visuales, navegación, legibilidad y facilidad de interacción.
-- Aspectos evaluados: Contraste de colores, tamaño de textos, botones, etiquetas y accesibilidad de los componentes.
-- Módulos evaluados: Registro, Login, Dasboard, Dashboard Admin, Contacto y Perfil.
-- Evidencias: https://drive.google.com/drive/folders/1x4MFKilzMF6N94fcjShVFZWc-33-Dds8?usp=drive_link
+- **Herramientas utilizadas:** Accessibility Scanne.
+- **Pruebas implementadas:** Verificación de elementos visuales, navegación, legibilidad y facilidad de interacción.
+- **Aspectos evaluados:** Contraste de colores, tamaño de textos, botones, etiquetas y accesibilidad de los componentes.
+- **Módulos evaluados:** Registro, Login, Dasboard, Dashboard Admin, Contacto y Perfil.
+- **Evidencias:** https://drive.google.com/drive/folders/1x4MFKilzMF6N94fcjShVFZWc-33-Dds8?usp=drive_link
